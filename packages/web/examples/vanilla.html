@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SacredTime - Vanilla JS Example</title>
+  <link rel="stylesheet" href="../dist/styles.css">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+      background: #f5f5f5;
+    }
+    .example {
+      background: white;
+      padding: 2rem;
+      margin: 2rem 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #333;
+    }
+    h2 {
+      color: #666;
+      margin-top: 2rem;
+    }
+    code {
+      background: #f0f0f0;
+      padding: 0.2rem 0.4rem;
+      border-radius: 4px;
+      font-family: 'Courier New', monospace;
+    }
+  </style>
+</head>
+<body>
+  <h1>🌙 SacredTime - Islamic Calendar Widget</h1>
+  
+  <div class="example">
+    <h2>Basic Usage</h2>
+    <div id="sacred-time-widget"></div>
+    <p>This widget automatically detects your location and displays the current Islamic date.</p>
+  </div>
+
+  <div class="example">
+    <h2>Custom Location</h2>
+    <div id="sacred-time-custom"></div>
+    <p>Widget with manually set location (Riyadh, Saudi Arabia).</p>
+  </div>
+
+  <div class="example">
+    <h2>With Backend Integration</h2>
+    <div id="sacred-time-backend"></div>
+    <p>Widget configured to fetch moon sightings from backend API.</p>
+  </div>
+
+  <script src="../dist/index.umd.js"></script>
+  <script>
+    // Basic usage - auto-detect location
+    SacredTime.initSacredTime({
+      target: 'sacred-time-widget',
+      autoDetectLocation: true,
+      onDateChange: (date) => {
+        console.log('Date changed:', date);
+      },
+      onLocationDetected: (location) => {
+        console.log('Location detected:', location);
+      }
+    });
+
+    // Custom location
+    SacredTime.initSacredTime({
+      target: 'sacred-time-custom',
+      location: {
+        latitude: 24.7136,
+        longitude: 46.6753
+      },
+      autoDetectLocation: false
+    });
+
+    // With backend
+    SacredTime.initSacredTime({
+      target: 'sacred-time-backend',
+      backendUrl: 'http://localhost:3000',
+      autoDetectLocation: true
+    });
+  </script>
+</body>
+</html>
+

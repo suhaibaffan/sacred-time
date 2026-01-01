@@ -1,0 +1,28 @@
+{
+  "name": "sacred-time",
+  "version": "1.0.0",
+  "description": "Islamic calendar monorepo with sunset-based date changes and moon sighting support",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "clean": "npm run clean --workspaces"
+  },
+  "keywords": [
+    "islamic",
+    "calendar",
+    "hijri",
+    "lunar",
+    "moon-sighting"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.5"
+  }
+}
+

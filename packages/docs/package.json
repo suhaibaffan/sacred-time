@@ -1,0 +1,33 @@
+{
+  "name": "@sacred-time/docs",
+  "version": "1.0.0",
+  "description": "Documentation website for SacredTime Islamic Calendar",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@sacred-time/web": "file:../web",
+    "@sacred-time/core": "file:../core",
+    "prismjs": "^1.29.0",
+    "react-syntax-highlighter": "^15.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "@types/prismjs": "^1.26.3",
+    "@types/react-syntax-highlighter": "^15.5.11",
+    "typescript": "^5.3.3",
+    "tailwindcss": "^3.3.6",
+    "postcss": "^8.4.32",
+    "autoprefixer": "^10.4.16"
+  }
+}
+

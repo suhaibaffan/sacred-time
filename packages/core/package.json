@@ -1,0 +1,27 @@
+{
+  "name": "@sacred-time/core",
+  "version": "1.0.0",
+  "description": "Core Islamic calendar library with sunset-based date changes and moon sighting",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Tests coming soon\"",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "islamic",
+    "calendar",
+    "hijri",
+    "lunar"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "suncalc": "^1.9.0"
+  }
+}
+
